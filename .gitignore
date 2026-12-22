@@ -1,0 +1,25 @@
+# Python caches, local environments and private settings
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+
+# Local installation and generated files
+/runtime/
+/packages/
+/models/
+/cache/
+/app/
+/build/
+/dist/
+*.exe
+*.ico
+*.log
+*.zip
+*.task
+Thumbs.db
+Desktop.ini
